@@ -10,3 +10,5 @@ The tweak manipulates the choice of items.  Each tweak consists of randomly muta
 Our score returns the total-value of a given selection of items unless it is overweight.  If the selection is overweight, our score returns the capacity minus the total-weight.  The overweight score reflects the magnitude to which the selection of items is overweight as a negative number.
 
 # Results
+for results click this link:
+https://github.com/morrislenny/simple-search/blob/master/docs/Tweak.md
